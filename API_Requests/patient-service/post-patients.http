@@ -1,0 +1,14 @@
+### creates a new patient entity
+POST http://lb-246c99a2.elb.localhost.localstack.cloud:4004/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+"name": "John Snow testing part ",
+"email": "testednow6331@gmail.com",
+ "address": "123 Main St, Springfield",
+ "date_Of_Birth":"1985-06-15",
+ "registered_date":"2024-01-10"
+}
+
+
